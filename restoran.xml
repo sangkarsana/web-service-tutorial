@@ -1,0 +1,30 @@
+<!--
+    Contoh data menu restoran dalam format XML.
+    Setiap menu memiliki nama, kategori, harga, dan deskripsi.
+-->
+<menuRestoran>
+    <menu>
+        <nama>Nasi Goreng</nama>
+        <kategori>Makanan</kategori>
+        <harga>20000</harga>
+        <deskripsi>Nasi goreng dengan telur dan ayam.</deskripsi>
+    </menu>
+    <menu>
+        <nama>Mie Ayam</nama>
+        <kategori>Makanan</kategori>
+        <harga>18000</harga>
+        <deskripsi>Mie ayam dengan pangsit dan sayuran.</deskripsi>
+    </menu>
+    <menu>
+        <nama>Es Teh Manis</nama>
+        <kategori>Minuman</kategori>
+        <harga>5000</harga>
+        <deskripsi>Teh manis dingin segar.</deskripsi>
+    </menu>
+    <menu>
+        <nama>Jus Jeruk</nama>
+        <kategori>Minuman</kategori>
+        <harga>8000</harga>
+        <deskripsi>Jus jeruk segar tanpa gula tambahan.</deskripsi>
+    </menu>
+</menuRestoran>
